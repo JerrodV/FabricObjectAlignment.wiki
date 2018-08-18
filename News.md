@@ -4,5 +4,3 @@ The object I have is a bastardization of this topic. I will need to pull the wor
 My goal is to have that object posted by 5/27/2018 and a good fiddle example the following weekend.
 
 <hr>
-
-I uploaded better..not working yet
